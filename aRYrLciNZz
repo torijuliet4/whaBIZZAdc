@@ -1,0 +1,20 @@
+import random
+
+def generate_random_list():
+    random_list = []
+    for _ in range(10):
+        random_list.append(random.randint(1, 100))
+    return random_list
+
+def count_even_numbers(random_list):
+    count = 0
+    for num in random_list:
+        if num % 2 == 0:
+            count += 1
+    return count
+
+random_numbers = generate_random_list()
+num_even_numbers = count_even_numbers(random_numbers)
+
+print("Generated random list: ", random_numbers)
+print("Number of even numbers: ", num_even_numbers)
